@@ -1,0 +1,15 @@
+tensorflow==2.20.0
+keras==3.13.2
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+ipykernel
+fastapi
+pydantic
+uvicorn
+streamlit
+
+
+#py -3.10 -m venv myenv{create venv using the python 10.}

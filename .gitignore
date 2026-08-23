@@ -1,0 +1,4 @@
+src/__pycache__
+datasets/test.csv
+datasets/train (2).csv
+datasets/categories.json
