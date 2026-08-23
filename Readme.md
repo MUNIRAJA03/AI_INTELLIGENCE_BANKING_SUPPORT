@@ -713,7 +713,7 @@ smartbank-ai/
 Clone the repository:
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/munirajabommisetty-cmyk/Banking-Intent-AI-Intelligent-Banking-Support
 ```
 
 Move into the project folder:
@@ -883,14 +883,9 @@ card_payment_not_recognised
 - Softmax multiclass classification.
 
 ---
-
-## 📌 Resume Description
-
-> Built SmartBank AI, an NLP-based banking support-ticket routing system that classifies customer messages into 77 intents. Implemented and compared BiRNN, BiGRU, and BiLSTM models using text vectorization, padded sequences, confidence-based routing, and pretrained GloVe embedding experiments. Evaluated performance using accuracy, macro F1-score, and confusion matrices.
-
----
 ## 👨‍💻 Author
 MUNIRAJA BOMMISETTY
+
 B.Tech — Artificial Intelligence & Machine Learning
+
 GitHub: https://github.com/munirajabommisetty-cmyk
-Linkedin:
